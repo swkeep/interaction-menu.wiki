@@ -9,13 +9,13 @@ The primary goal is not to replace target scripts; instead, it can be used simul
     <table>
     <tr>
         <td align="center">
-            <img src=".github/images/preview_1.jpg" />
+            <img src="https://github.com/swkeep/interaction-menu/blob/main/.github/images/preview_1.jpg" />
         </td>
         <td align="center">
-            <img src=".github/images/preview_2.jpg" />
+            <img src="https://github.com/swkeep/interaction-menu/blob/main/.github/images/preview_2.jpg" />
         </td>
         <td align="center">
-            <img src=".github/images/preview_3.jpg" />
+            <img src="https://github.com/swkeep/interaction-menu/blob/main/.github/images/preview_3.jpg" />
         </td>
     </tr>
     </table>
@@ -25,10 +25,10 @@ The primary goal is not to replace target scripts; instead, it can be used simul
     <table>
     <tr>
         <td align="center">
-            <img src=".github/images/preview_4.jpg" />
+            <img src="https://github.com/swkeep/interaction-menu/blob/main/.github/images/preview_4.jpg" />
         </td>
         <td align="center">
-            <img src=".github/images/preview_5.jpg" />
+            <img src="https://github.com/swkeep/interaction-menu/blob/main/.github/images/preview_5.jpg" />
         </td>
     </tr>
     </table>
@@ -80,11 +80,11 @@ The interaction menu features an automatic dark theme selection based on the tim
     <table>
         <tr>
             <td align="center">
-                <img src=".github/images/menu_glow_dark2.jpg" alt="Light Theme" />
+                <img src="https://github.com/swkeep/interaction-menu/blob/main/.github/images/menu_glow_dark2.jpg" alt="Light Theme" />
                 <p>Light Theme</p>
             </td>
             <td align="center">
-                <img src=".github/images/menu_light.jpg" alt="Dark Theme" />
+                <img src="https://github.com/swkeep/interaction-menu/blob/main/.github/images/menu_light.jpg" alt="Dark Theme" />
                 <p>Dark Theme</p>
             </td>
         </tr>
@@ -173,7 +173,7 @@ So, imagine you're in a game world, right? Now, think of a "zone" as an invisibl
     <table>
     <tr>
         <td align="center">
-            <video src=".github/images/zone-based.mp4" autoplay loop ></video>
+            <video src="https://github.com/swkeep/interaction-menu/blob/main/.github/images/zone-based.mp4" autoplay loop ></video>
             <p>box zone + rotation = 3d</p>
         </td>
     </tr>
@@ -209,7 +209,7 @@ The static menus won't update the entities's positions on runtime, even though t
     <table>
     <tr>
         <td align="center">
-            <video src=".github/images/not_static.mp4" autoplay loop ></video>
+            <video src="https://github.com/swkeep/interaction-menu/blob/main/.github/images/not_static.mp4" autoplay loop ></video>
             <p>static = false (Default)</p>
         </td>
     </tr>
@@ -217,7 +217,7 @@ The static menus won't update the entities's positions on runtime, even though t
     <table>
     <tr>
         <td align="center">
-            <video src=".github/images/static.mp4" autoplay loop ></video>
+            <video src="https://github.com/swkeep/interaction-menu/blob/main/.github/images/static.mp4" autoplay loop ></video>
             <p>static = true</p>
         </td>
     </tr>
@@ -232,7 +232,7 @@ You can choose to make the menu have a glowing border.
     <table>
         <tr>
             <td align="center">
-                <img src=".github/images/menu_glow_dark.jpg" alt="Glow" />
+                <img src="https://github.com/swkeep/interaction-menu/blob/main/.github/images/menu_glow_dark.jpg" alt="Glow" />
                 <p>glow = true</p>
             </td>
       </tr>
@@ -256,7 +256,7 @@ Indicators can have a glow effect to.
     <table>
         <tr>
             <td align="center">
-                <img src=".github/images/indicator_glow.jpg" alt="Glow" />
+                <img src="https://github.com/swkeep/interaction-menu/blob/main/.github/images/indicator_glow.jpg" alt="Glow" />
                 <p>glow = true</p>
             </td>
       </tr>
@@ -283,11 +283,11 @@ You have the option to create a unique menu on the entity and remove all global 
     <table>
         <tr>
             <td align="center">
-                <img src=".github/images/first_interaction.jpg" alt="suppressGlobals" />
+                <img src="https://github.com/swkeep/interaction-menu/blob/main/.github/images/first_interaction.jpg" alt="suppressGlobals" />
                 <p>suppressGlobals = false</p>
             </td>
             <td align="center">
-                <img src=".github/images/suppressGlobals.jpg" alt="suppressGlobals" />
+                <img src="https://github.com/swkeep/interaction-menu/blob/main/.github/images/suppressGlobals.jpg" alt="suppressGlobals" />
                 <p>suppressGlobals = true</p>
             </td>
         </tr>
@@ -320,7 +320,7 @@ Check these two links for more information
 Example
 <div align="center">
 
-<img src=".github/images/custom_indicator.jpg" />
+<img src="https://github.com/swkeep/interaction-menu/blob/main/.github/images/custom_indicator.jpg" />
 
 </div>
 
@@ -351,7 +351,7 @@ Example
 
 <div align="center">
 
-<video src=".github/images/extra.mp4" autoplay loop></video>
+<video src="https://github.com/swkeep/interaction-menu/blob/main/.github/images/extra.mp4" autoplay loop></video>
 
 </div>
 
@@ -424,7 +424,7 @@ Example
 
 <div align="center">
 
-<img src=".github/images/first_interaction.jpg" />
+<img src="https://github.com/swkeep/interaction-menu/blob/main/.github/images/first_interaction.jpg" />
 
 </div>
 
@@ -499,7 +499,7 @@ Example
 
 <div align="center">
 
-<video src=".github/images/canInteract_interaction.mp4" autoplay loop ></video>
+<video src="https://github.com/swkeep/interaction-menu/blob/main/.github/images/canInteract_interaction.mp4" autoplay loop ></video>
 
 </div>
 
@@ -540,7 +540,7 @@ Example
 
 <div align="center">
 
-<img src=".github/images/interaction_style.jpg" />
+<img src="https://github.com/swkeep/interaction-menu/blob/main/.github/images/interaction_style.jpg" />
 
 </div>
 
@@ -583,7 +583,7 @@ Example
 
 <div align="center">
 
-<video src=".github/images/interacion_video.mp4" autoplay loop ></video>
+<video src="https://github.com/swkeep/interaction-menu/blob/main/.github/images/interacion_video.mp4" autoplay loop ></video>
 
 </div>
 
@@ -620,7 +620,7 @@ Example
 
 <div align="center">
 
-<img src=".github/images/interacion_picture.jpg" />
+<img src="https://github.com/swkeep/interaction-menu/blob/main/.github/images/interacion_picture.jpg" />
 
 </div>
 
@@ -651,7 +651,7 @@ Example
 
 <div align="center">
 
-<video src=".github/images/interacion_bind_progress.mp4" autoplay loop></video>
+<video src="https://github.com/swkeep/interaction-menu/blob/main/.github/images/interacion_bind_progress.mp4" autoplay loop></video>
 
 </div>
 
@@ -688,7 +688,7 @@ Properties are essentially the same properties we have in [`create()`](#list-of-
 
 <div align="center">
 
-<img src=".github/images/globals_three.jpg" />
+<img src="https://github.com/swkeep/interaction-menu/blob/main/.github/images/globals_three.jpg" />
 
 </div>
 
@@ -830,7 +830,7 @@ exports['interactionMenu']:set {
 
 <div align="center">
 
-<video src=".github/images/hide_menu.mp4" autoplay loop></video>
+<video src="https://github.com/swkeep/interaction-menu/blob/main/.github/images/hide_menu.mp4" autoplay loop></video>
 
 </div>
 
@@ -847,7 +847,7 @@ exports['interactionMenu']:set {
 
 <div align="center">
 
-<video src=".github/images/hide_menu_option.mp4" autoplay loop></video>
+<video src="https://github.com/swkeep/interaction-menu/blob/main/.github/images/hide_menu_option.mp4" autoplay loop></video>
 
 </div>
 
@@ -876,7 +876,7 @@ For example, updating the label:
 
 <div align="center">
 
-<video src=".github/images/output_dynamic_value.mp4" autoplay loop></video>
+<video src="https://github.com/swkeep/interaction-menu/blob/main/.github/images/output_dynamic_value.mp4" autoplay loop></video>
 
 </div>
 
@@ -892,7 +892,7 @@ exports['interactionMenu']:set {
 
 <div align="center">
 
-<video src=".github/images/update_position.mp4" autoplay loop></video>
+<video src="https://github.com/swkeep/interaction-menu/blob/main/.github/images/update_position.mp4" autoplay loop></video>
 
 </div>
 
@@ -910,7 +910,7 @@ exports['interactionMenu']:remove(id)
 
 <div align="center">
 
-<video src=".github/images/remove_interaction.mp4" autoplay loop></video>
+<video src="https://github.com/swkeep/interaction-menu/blob/main/.github/images/remove_interaction.mp4" autoplay loop></video>
 
 </div>
 
